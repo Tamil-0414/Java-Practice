@@ -1,0 +1,3020 @@
+public class Main{
+    public static void main(String[]args)
+    {
+        int num=14;
+        char a='T';
+        float q=3.14f;
+        double c=10999d;
+        String st="Tamil";
+        boolean v=false;
+        System.out.println(num); 
+        System.out.println(a);
+        System.out.println(q);
+        System.out.println(c);
+        System.out.println(st);
+        System.out.println(v);
+    }
+}
+
+
+public class Main{
+    public static void main(String[]args)
+    {
+        int num=37,num2=35;
+        System.out.println(num+num2); 
+        System.out.println(num-num2); 
+        System.out.println(num*num2); 
+        System.out.println(num/num2); 
+        System.out.println(num%num2); 
+    }
+}
+
+
+public class Main{
+    public static void main(String[]args)
+    {
+        int num=14;
+        System.out.println(num+=21); 
+        System.out.println(num-=4); 
+        System.out.println(num*=2); 
+        System.out.println(num/=4); 
+        System.out.println(num%=14); 
+    }
+}
+
+
+public class Main{
+    public static void main(String[]args)
+    {
+        int num=14,num2=7;
+        System.out.println(num>num2); 
+        System.out.println(num<num2); 
+        System.out.println(num>=num2); 
+        System.out.println(num<=num2); 
+        System.out.println(num==num2); 
+        System.out.println(num!=num2); 
+    }
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		int n=14,m=13;
+		System.out.println(n>100 && m>100);
+		System.out.println(n>100 || m>100);
+		System.out.println(n>100 && m<100);
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		int n=14,m=13;
+		System.out.println(n&m);
+		System.out.println(n|m);
+		System.out.println(~n);
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		int n=14,m=13;
+		System.out.println(n>>1);
+		System.out.println(m>>1);
+		System.out.println(n<<2);
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		System.out.println(Integer.SIZE);
+		System.out.println(Integer.BYTES);
+		System.out.println(Float.SIZE);
+		System.out.println(Float.BYTES);
+		System.out.println(Short.SIZE);
+		System.out.println(Short.BYTES);
+		System.out.println(Character.SIZE);
+		System.out.println(Character.BYTES);
+		System.out.println(String.SIZE);
+		System.out.println(String.BYTES);
+		System.out.println(Long.SIZE);
+		System.out.println(Long.BYTES);
+		System.out.println(Double.SIZE);
+		System.out.println(Double.BYTES);
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		float n=1.43f;
+		System.out.println((int)n);
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		System.out.println(4*3+1);
+		System.out.println(4*(3+1));
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		int a=1,b=3;
+		System.out.println((b>1)?a:b);
+	}
+}
+
+
+import java.util.Scanner;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		System.out.println("What is your Name");
+		String str=s.nextLine();
+		System.out.println(str);
+		System.out.println("What is your point");
+		int point=s.nextInt();
+		System.out.println(point);
+	}
+}
+
+
+
+import java.util.Scanner;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		System.out.println("What is your Name");
+		String str=s.nextLine();
+		System.out.println(str);
+		System.out.println("What is your point");
+		int point=s.nextInt();
+		System.out.println(point);
+		s.nextLine();
+		System.out.println("What is your id");
+		String id=s.nextLine();
+		System.out.println(id);
+	}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int b=s.nextInt();
+		if(a>b)
+		{
+			System.out.println("a is greater");
+		}
+		else
+		{
+			System.out.println("b is greater");
+		}
+	}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		if(a%2==0)
+		{
+			System.out.println("a is even");
+		}
+		else
+		{
+			System.out.println("a is odd");
+		}
+	}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		if ((a % 4 == 0 && a % 100 != 0) || (a % 400 == 0))
+		{
+			System.out.println("a is leap year");
+		}
+		else
+		{
+			System.out.println("a is not a leap year");
+		}
+	}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int b=s.nextInt();
+		if (a>b)
+		{
+			System.out.println("a is greater");
+		}
+		else if (a<b)
+		{
+			System.out.println("b is greater");
+		}
+		else
+		{
+			System.out.println("both are equal");
+		}
+	}
+}
+
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int b=s.nextInt();
+		if (a!=b)
+		{
+			System.out.println("both are not equal");
+		if (a<b)
+		{
+			System.out.println("b is greater");
+		if (a>b)
+		{
+			System.out.println("a is greater");
+		}
+		}
+
+		else
+		{
+			System.out.println("both are equal");
+		}
+	}
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		char a=s.next().charAt(0);
+		switch(a)
+		{
+			case 'A':
+			case 'a':
+			case 'E':
+			case 'e':
+			case 'I':
+			case 'i':
+			case 'O':
+			case 'o':
+			case 'U':
+			case 'u':
+			System.out.print("vowel");
+			break;
+			default:
+			System.out.print("not a vowel");
+		}
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		String a=s.nextLine();
+		switch(a)
+		{
+			case "red colour":
+			System.out.print("red colour");
+			break;
+			default:
+			System.out.print("no colour");
+		}
+}
+}
+
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int start=s.nextInt();
+		int end=s.nextInt();
+		int sum=0;
+		while(start<=end)
+		{
+			sum=sum+start;
+			start++;
+		}
+		System.out.print(sum);
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int end=s.nextInt();
+		int fact=1;
+		for(int i=end;i>=1;i-=1)
+		{
+			fact=fact*i;
+		}
+		System.out.print(fact);
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int si=s.nextInt();
+		for(int i=0;i<si;i+=1,System.out.println())
+		{
+			for(int j=0;j<si;j+=1)
+			{
+				System.out.print("!");
+			}
+		}
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int si=s.nextInt();
+		for(int i=1;i<=si;i+=1,System.out.println())
+		{
+			for(int j=1;j<=si;j+=1)
+			{
+				if(i==1 || j==1 || i==si || j==si)
+				{
+					System.out.print("* ");
+				}
+				else
+				{
+					System.out.print("  ");
+				}
+			}
+		}
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int si=s.nextInt();
+		for(int i=1;i<=si;i+=1,System.out.println())
+		{
+			for(int j=1;j<=si;j+=1)
+			{
+				if(i==1 || j==1 || i==si || j==si||i==j||i+j==si+1)
+				{
+					System.out.print("* ");
+				}
+				else
+				{
+					System.out.print("  ");
+				}
+			}
+		}
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int si=s.nextInt();
+		int mid=si/2+1;
+		for(int i=1;i<=si;i+=1,System.out.println())
+		{
+			for(int j=1;j<=si;j+=1)
+			{
+				if(i==mid|| j==mid)
+				{
+					System.out.print("* ");
+				}
+				else
+				{
+					System.out.print("  ");
+				}
+			}
+		}
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int si=s.nextInt();
+		int mid=si/2+1;
+		for(int i=1;i<=si;i+=1,System.out.println())
+		{
+			for(int j=1;j<=i;j+=1)
+			{
+					System.out.print("8 ");
+			}
+		}
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int si=s.nextInt();
+		for(int i=si;i>=1;i-=1,System.out.println())
+		{
+			for(int j=1;j<=i;j+=1)
+			{
+					System.out.print("8 ");
+			}
+		}
+}
+}
+
+
+import java.util.*;
+ public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int si=s.nextInt();
+		for(int i=0;i<=si;i+=1,System.out.println())
+		{
+			for(int j=1;j<=i;j+=1)
+			{
+					System.out.print("8 ");
+			}
+		}
+		for(int i=si;i>=1;i-=1,System.out.println())
+		{
+			for(int j=1;j<=i;j+=1)
+			{
+					System.out.print("8 ");
+			}
+		}
+}
+}
+
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int[] arr=new int[a];
+		for(int i=0;i<a;i+=1)
+		{
+			arr[i]=s.nextInt();
+		}
+		for(int i=0;i<a;i+=1)
+		{
+			System.out.print(arr[i]+" ");
+		}
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int[] arr=new int[a];
+		for(int i=0;i<a;i+=1)
+		{
+			arr[i]=s.nextInt();
+		}
+		for(int i=a-1;i>=0;i-=1)
+		{
+			System.out.print(arr[i]+" ");
+		}
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		int [] arr={1,2,3,4,5,6,7,8};
+		for(int i=0;i<arr.length;i+=1)
+		{
+			System.out.print(arr[i]+" ");
+		}
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		int [] arr={1,2,3,4,5,6,7,8};
+		for(int i=0;i<arr.length;i+=1)
+		{
+			System.out.print(arr[i]+" ");
+		}
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int[] arr=new int[a];
+		for(int i=0;i<a;i+=1)
+		{
+			arr[i]=s.nextInt();
+		}
+		int min=arr[0];
+		for(int i=0;i<a;i+=1)
+		{
+			if(arr[i]<min)
+			{
+				min=arr[i];
+			}
+		}
+		System.out.println(min);
+		int max=arr[0];
+		for(int i=0;i<a;i+=1)
+		{
+			if(arr[i]>max)
+			{
+				max=arr[i];
+			}
+		}
+		System.out.print(max);
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int[] arr=new int[a];
+		for(int i=0;i<a;i+=1)
+		{
+			arr[i]=s.nextInt();
+		}
+		int min=arr[0];
+		for(int i=0;i<a;i+=1)
+		{
+			if(arr[i]<min)
+			{
+				min=arr[i];
+			}
+		}
+		System.out.println(min);
+		int max=arr[0];
+		for(int i=0;i<a;i+=1)
+		{
+			if(arr[i]>max)
+			{
+				max=arr[i];
+			}
+		}
+		System.out.println(max);
+		System.out.print(max-min);
+	}
+}
+
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int[] arr=new int[a];
+		for(int i=0;i<a;i+=1)
+		{
+			arr[i]=s.nextInt();
+		}
+		for(int i=0;i<a;i+=1)
+		{
+			for(int j=0;j<a-1;j+=1)
+			{
+				if (arr[j]>arr[j+1])
+				{
+					int temp=arr[j];
+					arr[j]=arr[j+1];
+					arr[j+1]=temp;
+				}
+			}
+		}
+		for(int i=0;i<a;i+=1)
+		{
+			System.out.print(arr[i]+" ");
+		}
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int[] arr=new int[a];
+		for(int i=0;i<a;i+=1)
+		{
+			arr[i]=s.nextInt();
+		}
+		for(int i=0;i<a;i+=1)
+		{
+			for(int j=0;j<a-1;j+=1)
+			{
+				if (arr[j]<arr[j+1])
+				{
+					int temp=arr[j];
+					arr[j]=arr[j+1];
+					arr[j+1]=temp;
+				}
+			}
+		}
+		for(int i=0;i<a;i+=1)
+		{
+			System.out.print(arr[i]+" ");
+		}
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int row=s.nextInt();
+		int col=s.nextInt();
+		int[][] arr=new int[row][col];
+		for(int i=0;i<row;i+=1)
+		{
+			for(int j=0;j<col;j+=1)
+			{
+				arr[i][j]=s.nextInt();
+			}
+		}
+		for(int i=0;i<row;i+=1,System.out.println())
+		{
+			for(int j=0;j<col;j+=1)
+			{
+				System.out.print(arr[i][j]+" ");
+			}
+		}
+	}
+}
+
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int row=s.nextInt();
+		int col=s.nextInt();
+		int[][] arr=new int[row][col];
+		for(int i=0;i<row;i+=1)
+		{
+			for(int j=0;j<col;j+=1)
+			{
+				arr[i][j]=s.nextInt();
+			}
+		}
+		for(int i=0;i<row;i+=1,System.out.println())
+		{
+			int max=arr[i][0];
+			for(int j=0;j<col;j+=1)
+			{
+				if(arr[i][j]>max)
+				{
+					max=arr[i][j];
+				}
+			}
+				System.out.print(max+" ");
+		}
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		String st=s.nextLine();
+		int count=0;
+		for(int i=0;i<st.length();i+=1)
+		{
+			char c=st.charAt(i);
+			if(c=='a'||c=='e'||c=='i'||c=='o'||c=='u'||c=='A'||c=='E'||c=='I'||c=='O'||c=='U')
+			{
+				count+=1;
+			}
+		}
+		System.out.print(count);
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		String st=s.nextLine();
+		int count=0;
+		for(int i=0;i<st.length();i+=1)
+		{
+			char c=Character.toLowerCase(st.charAt(i));
+			if(c=='a'||c=='e'||c=='i'||c=='o'||c=='u')
+			{
+				count+=1;
+			}
+		}
+		System.out.print(count);
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		String st=s.nextLine();
+		int count=0;
+		for(int i=st.length()-1;i>=0;i-=1)
+		{
+			System.out.print(st.charAt(i));
+		}
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		String st=s.nextLine();
+		String res="";
+		for(int i=st.length()-1;i>=0;i-=1)
+		{
+			res=res+st.charAt(i);
+		}
+		if(st.equals(res))
+		{
+			System.out.print("palindrome");
+		}
+		else
+		{
+			System.out.print("not a palindrome");
+		}
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		String st=s.nextLine();
+		char find=s.next().charAt(0);
+		char replace=s.next().charAt(0);
+		String res="";
+		for(int i=0;i<st.length();i+=1)
+		{
+			char ch=st.charAt(i);
+			if(ch==find)
+			{
+				res=res+replace;
+			}
+			else
+			{
+				res+=ch;
+			}
+		}
+		System.out.print(res);
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		String st=s.nextLine();
+		st=st.toLowerCase();
+		int[] freq=new int[256];
+		for(int i=0;i<st.length();i+=1)
+		{
+			char ch=st.charAt(i);
+			freq[ch]+=1;
+		}
+		for(int i=0;i<256;i+=1)
+		{
+			if(freq[i]>0)
+			System.out.println((char)i+"="+freq[i]);
+		}
+	}
+}
+
+
+public class Main {
+	void add(int a,int b)
+	{
+		int sum=a+b;
+		System.out.print(sum);
+	}
+	public static void main(String[] args) {
+		Main obj=new Main();
+		int a=4,b=4;
+		obj.add(a,b);
+	}
+}
+
+
+public class Main {
+	void add(int a,int b)
+	{
+		int sum=a+b;
+		System.out.print(sum);
+	}
+	public static void main(String[] args) {
+		Main obj=new Main();
+		int a=4,b=4;
+		obj.add(a,b);
+	}
+}
+
+
+import java.util.*;
+public class Main {
+	static int add(int a,int b)
+	{
+		int sum=a+b;
+		return sum;
+	}
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		int b=s.nextInt();
+		System.out.print(add(a,b));
+	}
+}
+
+
+
+
+import java.util.*; 	
+class Student 
+{
+	String name;
+	int id;
+	void display()
+	{ 
+		System.out.print(name+" "+id);
+	}
+}
+public class Main
+{
+	 public static void main(String[] args) 
+	 {
+		Scanner sc=new Scanner(System.in);
+		Student s=new Student(); 
+		String name=sc.nextLine(); 
+		int id=sc.nextInt(); 
+		sc.nextLine();
+		s.name=name;
+		s.id=id; s.display();
+		Student s2=new Student(); 
+		name=sc.nextLine();
+		id=sc.nextInt();
+		s2.name=name; 
+		s2.id=id; 
+		s2.display();
+		} 
+}
+
+
+import java.util.*;
+
+class Student 
+{
+    String name;
+    int id;
+
+    Student(String n, int val)
+    {
+        name = n;
+        id = val;
+    }
+
+    void display()
+    { 
+        System.out.println(name + " " + id);
+    }
+}
+
+public class Main
+{
+    public static void main(String[] args) 
+    {
+        Scanner sc = new Scanner(System.in);
+
+        String name = sc.nextLine();
+        int id = sc.nextInt();
+
+        Student s = new Student(name, id);
+
+        s.display();
+    } 
+}
+
+
+import java.util.*;
+class Student
+{
+private String name;
+private int id;
+Student(String name,int id)
+{
+this.name=name;
+this.id=id;
+}
+public void  setid(int id)
+{
+    this.id=id;
+}
+public void  setname(String name)
+{
+    this.name=name;
+}
+public int getid()
+{
+    return id;
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		int age=18;
+		try
+		{
+		if(age<18)
+		{
+			throw new ArithmeticException("not eligible");
+		}
+		System.out.println("Eligible");
+		}
+		catch(Exception e)
+		{
+			System.out.println(e.getMessage());
+		}
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		try
+		{
+			int[] arr={14,24,51};
+			System.out.print(arr[4]);
+		}
+		catch(Exception e)
+		{
+			System.out.println("array out of bound");
+		}
+	}
+}
+
+
+public class Main{
+	public static void main(String[] args)
+	{
+		try{
+	String str=null;
+	System.out.print(str.length());
+		}
+		catch(NullPointerException e)
+		{
+			System.out.print("No object");
+		}
+	}
+}
+
+
+class InvalidAgeException extends Exception{
+	InvalidAgeException(String message)
+	{
+		super(message);
+	}
+}
+public class Main{
+	
+	public static void main(String[] args)
+	{
+	int age=10;
+	try{
+	if(age<18)
+	{
+
+		throw new InvalidAgeException("not eligible");
+	}
+		System.out.print("eligible");
+	}
+	catch(Exception e)
+	{
+	System.out.print(e.getMessage());
+	}
+	}
+}
+
+
+import java.util.ArrayList;
+
+	public class Main{
+		public static void main(String[] args)
+		{
+			//ArrayList<Integer> Student=new ArrayList<>();
+			ArrayList<String> Student=new ArrayList<>();
+			// Student.add(1);
+			// Student.add(12);
+			// Student.add(128);
+			Student.add("jinu");
+			Student.add("jinu");
+         for(int i=0;i<Student.size();i++)
+		 {
+			System.out.print(Student.get(i)+" ");
+		 }
+			// for(Integer i:Student)
+			// {
+			// 	System.out.print(i+" ");
+			// }
+		}
+	}
+	
+
+
+// import java.util.HashSet;
+import java.util.*;
+	public class Main{
+		public static void main(String[] args)
+		{
+			//ArrayList<Integer> Student=new ArrayList<>();
+			HashSet<String> Student=new HashSet<>();
+			// Student.add(1);
+			// Student.add(12);
+			// Student.add(128);
+			Student.add("jinu");
+			Student.add("jinu");
+			Student.add("jinukd");
+			Student.add("arun");
+       
+			for(String i:Student)
+			{
+				System.out.print(i+" ");
+			}
+		}
+	}
+
+
+
+import java.util.HashMap;
+	public class Main{
+		public static void main(String[] args)
+		{
+			HashMap<Integer,String> Student=new HashMap<>();
+			Student.put(101,"Tamil");
+			Student.put(102,"hulk");
+			Student.put(103,"Arnold");
+			Student.put(101,"");
+       
+			for(Integer i:Student.keySet())
+			{
+				System.out.println(i+" "+" "+Student.get(i));
+			}
+		}
+	}
+
+ public String getname()
+{
+    return name;
+}
+}
+public class Main{
+    public static void main(String[] args)
+    {
+    Scanner sc=new Scanner(System.in);
+    String name=sc.nextLine();
+    int id=sc.nextInt();
+    Student s=new Student(name,id);
+   System.out.print(s.getname()+" "+s.getid());
+ 
+    }
+}
+
+
+class Methodoverloading
+{
+	void add(int a)
+	{
+		System.out.println(a+9);
+	}
+	void add(int a,int b)
+	{
+		System.out.println(a+b);
+	}
+}
+	public class Main{
+		public static void main(String[] args){
+			Methodoverloading obj=new Methodoverloading();
+			obj.add(9);
+			obj.add(9,10);
+		}
+	
+}
+
+
+class Account
+{
+	void bankaccount()
+	{
+		System.out.println("acc");
+	}
+}
+	public class Main{
+		public static void main(String[] args){
+			Account obj = new Account();
+			obj.bankaccount();
+		}
+	
+	}
+
+
+class Account
+{
+	void bankaccount()
+	{
+		System.out.println("acc");
+	}
+}
+class Savings extends Account
+{
+	void savingsaccount()
+	{
+		System.out.print("savingacc");
+	}
+} 
+	public class Main{
+		public static void main(String[] args){
+			Savings obj = new Savings();
+			obj.bankaccount();
+			obj.savingsaccount();
+		}
+	
+	}		
+
+
+class Account
+{
+	void bankaccount()
+	{
+		System.out.println("acc");
+	}
+}
+class Savings extends Account
+{
+	void savingsaccount()
+	{
+		System.out.println("savingacc");
+	}
+} 
+class Current extends Savings
+{
+	void currentaccount()
+	{
+		System.out.println("currentacc");
+	}
+} 
+	public class Main{
+		public static void main(String[] args){
+			Current obj = new Current();
+			obj.bankaccount();
+			obj.savingsaccount();
+			obj.currentaccount();
+		}
+	
+	}
+
+
+class Account 
+{ 
+	void deposit() 
+	{ 
+		System.out.println("Account"); 
+	} 
+} 
+class Savingaccount extends Account
+{
+	@Override 
+	void deposit()
+	{ 
+		System.out.println("Savings Account");
+		}
+}
+class Currentaccount extends Account
+{
+	@Override 
+	void deposit()
+	{ 
+		System.out.println("Current Account"); 
+	}
+}
+public class Main{ 
+	public static void main(String[] args) { 
+		Account obj=new Savingaccount(); 
+		obj.deposit(); 
+		} 
+	}		
+
+
+import java.util.*; 
+interface Academic{ 
+	void marks(); 
+	} 
+interface Percentage{ 
+	void Attendance();
+	} 
+class Student implements Academic,Percentage 
+{
+	private int mark; 
+	private int percentage; 
+	Student(int mark,int percentage) 
+	{ 
+	    this.mark=mark; 
+	    this.percentage=percentage; 
+	} public void marks() { 
+		System.out.println("mark"+ mark);
+		 } 
+public void Attendance() 
+	{ 
+		System.out.println("percentage"+" "+percentage); 
+		}
+		 }
+public class Main{ public static void main(String[] args) { 
+	Scanner sc=new Scanner(System.in); 
+	int mark=sc.nextInt(); 
+	int percentage=sc.nextInt(); 
+	Student obj=new Student(mark,percentage); 
+	obj.marks(); 
+	obj.Attendance(); 
+	} 
+	}
+
+
+import java.util.*;
+interface Academic{
+	void marks();
+}
+interface Percentage{
+	void Attendance();
+}
+class Student implements Academic,Percentage
+{
+	private int[] mark;
+	private int percentage;
+	Student(int[] mark,int percentage)
+	{
+		this.mark=mark;
+		this.percentage=percentage;
+	}
+	public void marks()
+	{
+		for(int m:mark)
+		{
+        System.out.println("mark"+ m);
+		}
+		
+      
+	}
+	public void Attendance()
+	{
+      System.out.println("percentage"+" "+percentage);
+	}
+}
+public class Main{
+	public static void main(String[] args)
+	{
+		Scanner sc=new Scanner(System.in);
+		
+		int n=sc.nextInt();
+int[] mark=new int[n];
+for(int i=0;i<n;i++)
+{
+	mark[i]=sc.nextInt();
+}
+		int percentage=sc.nextInt();
+		Student obj=new Student(mark,percentage);
+		obj.marks();
+		obj.Attendance();
+	}
+}
+
+
+import java.util.*;
+interface Academic{
+	void marks();
+	void sum();
+}
+interface Percentage{
+	void Attendance();
+}
+class Student implements Academic,Percentage
+{
+	private int[] mark;
+	private int percentage;
+	private int sum;
+	Student(int[] mark,int percentage,int sum)
+	{
+		this.mark=mark;
+		this.percentage=percentage;
+		this.sum=sum;
+	}
+	public void marks()
+	{
+		for(int m:mark)
+		{
+        System.out.println("mark"+ m);
+		}
+	}
+	public void sum()
+	{
+        System.out.println("sum"+ sum);
+	}
+	public void Attendance()
+	{
+      System.out.println("percentage"+" "+percentage);
+	}
+}
+public class Main{
+	public static void main(String[] args)
+	{
+		Scanner sc=new Scanner(System.in);
+		
+		int n=sc.nextInt();
+int[] mark=new int[n];
+for(int i=0;i<n;i++)
+{
+	mark[i]=sc.nextInt();
+}
+int sum=0;
+for(int i=0;i<mark.length;i+=1)
+{
+	sum=sum+mark[i];
+}
+		int percentage=sc.nextInt();
+		Student obj=new Student(mark,percentage,sum);
+		obj.marks();
+		obj.sum();
+		obj.Attendance();
+	}
+}
+
+
+Conversation opened. 1 read message.
+
+Skip to content
+Using SRI RAMAKRISHNA ENGINEERING COLLEGE Mail with screen readers
+
+1 of 72
+(no subject)
+
+TAMILSELVAN B EEE <tamilselvan.2303137@srec.ac.in>
+Attachments
+5:52 PM (11 minutes ago)
+to Tāmîzh
+
+
+ One attachment
+  •  Scanned by Gmail
+
+Explain
+public class Main {
+	public static void main(String[] args) {
+		int age=18;
+		try
+		{
+		if(age<18)
+		{
+			throw new ArithmeticException("not eligible");
+		}
+		System.out.println("Eligible");
+		}
+		catch(Exception e)
+		{
+			System.out.println(e.getMessage());
+		}
+	}
+}
+
+
+public class Main {
+	public static void main(String[] args) {
+		try
+		{
+			int[] arr={14,24,51};
+			System.out.print(arr[4]);
+		}
+		catch(Exception e)
+		{
+			System.out.println("array out of bound");
+		}
+	}
+}
+
+
+public class Main{
+	public static void main(String[] args)
+	{
+		try{
+	String str=null;
+	System.out.print(str.length());
+		}
+		catch(NullPointerException e)
+		{
+			System.out.print("No object");
+		}
+	}
+}
+
+
+class InvalidAgeException extends Exception{
+	InvalidAgeException(String message)
+	{
+		super(message);
+	}
+}
+public class Main{
+	
+	public static void main(String[] args)
+	{
+	int age=10;
+	try{
+	if(age<18)
+	{
+
+		throw new InvalidAgeException("not eligible");
+	}
+		System.out.print("eligible");
+	}
+	catch(Exception e)
+	{
+	System.out.print(e.getMessage());
+	}
+	}
+}
+
+
+import java.util.ArrayList;
+
+	public class Main{
+		public static void main(String[] args)
+		{
+			//ArrayList<Integer> Student=new ArrayList<>();
+			ArrayList<String> Student=new ArrayList<>();
+			// Student.add(1);
+			// Student.add(12);
+			// Student.add(128);
+			Student.add("jinu");
+			Student.add("jinu");
+         for(int i=0;i<Student.size();i++)
+		 {
+			System.out.print(Student.get(i)+" ");
+		 }
+			// for(Integer i:Student)
+			// {
+			// 	System.out.print(i+" ");
+			// }
+		}
+	}
+	
+
+
+// import java.util.HashSet;
+import java.util.*;
+	public class Main{
+		public static void main(String[] args)
+		{
+			//ArrayList<Integer> Student=new ArrayList<>();
+			HashSet<String> Student=new HashSet<>();
+			// Student.add(1);
+			// Student.add(12);
+			// Student.add(128);
+			Student.add("jinu");
+			Student.add("jinu");
+			Student.add("jinukd");
+			Student.add("arun");
+       
+			for(String i:Student)
+			{
+				System.out.print(i+" ");
+			}
+		}
+	}
+
+
+
+import java.util.HashMap;
+	public class Main{
+		public static void main(String[] args)
+		{
+			HashMap<Integer,String> Student=new HashMap<>();
+			Student.put(101,"Tamil");
+			Student.put(102,"hulk");
+			Student.put(103,"Arnold");
+			Student.put(101,"");
+       
+			for(Integer i:Student.keySet())
+			{
+				System.out.println(i+" "+" "+Student.get(i));
+			}
+		}
+	}
+
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+	Node(int data)
+	{
+		this.data=data;
+		this.next=null;
+	}
+}
+public class Singlylinkedlist
+{
+static Node head=null;
+static void insertatbegin(int data)
+{
+	Node newnode=new Node(data);
+	if(head==null)
+	{
+		head=newnode;
+	}
+	else
+	{
+		newnode.next=head;
+		head=newnode;
+	}
+}
+	static void display()
+	{
+		Node temp=head;
+		while(temp!=null)
+		{
+			System.out.print(temp.data+" ");
+			temp=temp.next;
+		}
+	}
+	public static void main(String[] args) {
+		Scanner s=new Scanner(System.in);
+		int a=s.nextInt();
+		for(int i=0;i<a;i++)
+		{
+			int val=s.nextInt();
+			insertatbegin(val);
+			display();
+		}
+	}
+}
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+	Node(int data)
+	{
+		this.data=data;
+		this.next=null;
+	}
+}
+public class Singlylinkiedlist
+{
+static Node head=null;
+static void insertatbegin(int data)
+{
+Node newnode=new Node(data);
+if(head==null)
+{
+	head=newnode;
+}
+else
+{
+	newnode.next=head;
+	head=newnode;
+}
+}
+
+static void insertatend(int data)
+{
+	Node newnode=new Node(data);
+	if(head==null)
+	{
+		head=newnode;
+		return;
+	}
+	Node temp=head;
+	while(temp.next!=null)
+	{
+		temp=temp.next;
+	}
+	temp.next=newnode;
+	newnode=temp;
+}
+
+
+static void deleleatbegin()
+{
+	head=head.next;
+}
+static void display()
+{
+	Node temp=head;
+	while(temp!=null)
+	{
+		System.out.print(temp.data+" ");
+	temp=temp.next;
+	}
+}
+	public static void main(String[] args)
+	{
+       Scanner sc=new Scanner(System.in);
+	   int n=sc.nextInt();
+	   for(int i=0;i<n;i++)
+	   {
+		int val=sc.nextInt();
+		insertatend(val);
+	   }
+	   //deleleatbegin();
+	   display();
+	}
+}
+
+import java.util.*;
+
+class Node
+{
+	int data;
+	Node next;
+	Node(int data)
+	{
+		this.data=data;
+		this.next=null;
+	}
+}
+
+public class Singlylinkiedlist
+{
+static Node head=null;
+static void insertatbegin(int data)
+{
+Node newnode=new Node(data);
+if(head==null)
+{
+	head=newnode;
+}
+else
+{
+	newnode.next=head;
+	head=newnode;
+}
+}
+
+static void insertatend(int data)
+{
+	Node newnode=new Node(data);
+	if(head==null)
+	{
+		head=newnode;
+		return;
+	}
+	Node temp=head;
+	while(temp.next!=null)
+	{
+		temp=temp.next;
+	}
+	temp.next=newnode;
+	newnode=temp;
+}
+
+
+static void deleleatbegin()
+{
+	head=head.next;
+}
+
+static void deleleatend()
+{
+	Node temp=head;
+	while(temp.next.next!=null)
+	{
+		temp=temp.next;
+	}
+	temp.next=null;
+}
+
+static void display()
+{
+	Node temp=head;
+	while(temp!=null)
+	{
+		System.out.print(temp.data+" ");
+	temp=temp.next;
+	}
+}
+	public static void main(String[] args)
+	{
+       Scanner sc=new Scanner(System.in);
+	   int n=sc.nextInt();
+	   for(int i=0;i<n;i++)
+	   {
+		int val=sc.nextInt();
+		insertatend(val);
+	   }
+	   //deleleatbegin();
+	   deleleatend();
+	   display();
+	}
+}
+
+
+import java.util.*;
+
+class Node
+{
+	int data;
+	Node next;
+	Node(int data)
+	{
+		this.data=data;
+		this.next=null;
+	}
+}
+
+public class Singlylinkiedlist
+{
+static Node head=null;
+static void insertatbegin(int data)
+{
+Node newnode=new Node(data);
+if(head==null)
+{
+	head=newnode;
+}
+else
+{
+	newnode.next=head;
+	head=newnode;
+}
+}
+
+static void insertatend(int data)
+{
+	Node newnode=new Node(data);
+	if(head==null)
+	{
+		head=newnode;
+		return;
+	}
+	Node temp=head;
+	while(temp.next!=null)
+	{
+		temp=temp.next;
+	}
+	temp.next=newnode;
+	newnode=temp;
+}
+
+
+static void deleleatbegin()
+{
+	head=head.next;
+}
+
+static void deleleatend()
+{
+	Node temp=head;
+	while(temp.next.next!=null)
+	{
+		temp=temp.next;
+	}
+	temp.next=null;
+}
+static void middle()
+{
+	Node slow=head;
+	Node fast=head;
+	while(fast.next!=null&&fast.next.next!=null)
+	{
+		slow=slow.next;
+		fast=fast.next.next;
+	}
+	System.out.print(slow.data);
+}
+
+static void display()
+{
+	Node temp=head;
+	while(temp!=null)
+	{
+		System.out.print(temp.data+" ");
+	temp=temp.next;
+	}
+}
+	public static void main(String[] args)
+	{
+       Scanner sc=new Scanner(System.in);
+	   int n=sc.nextInt();
+	   for(int i=0;i<n;i++)
+	   {
+		int val=sc.nextInt();
+		insertatend(val);
+	   }
+	   //deleleatbegin();
+	   //deleleatend();
+	   //display();
+	   middle();
+	}
+}
+
+
+import java.util.*;
+
+class Node
+{
+	int data;
+	Node next;
+	Node(int data)
+	{
+		this.data=data;
+		this.next=null;
+	}
+}
+
+public class Singlylinkiedlist
+{
+static Node head=null;
+static void insertatbegin(int data)
+{
+Node newnode=new Node(data);
+if(head==null)
+{
+	head=newnode;
+}
+else
+{
+	newnode.next=head;
+	head=newnode;
+}
+}
+
+static void insertatend(int data)
+{
+	Node newnode=new Node(data);
+	if(head==null)
+	{
+		head=newnode;
+		return;
+	}
+	Node temp=head;
+	while(temp.next!=null)
+	{
+		temp=temp.next;
+	}
+	temp.next=newnode;
+	newnode=temp;
+}
+
+
+static void deleleatbegin()
+{
+	head=head.next;
+}
+
+static void deleleatend()
+{
+	Node temp=head;
+	while(temp.next.next!=null)
+	{
+		temp=temp.next;
+	}
+	temp.next=null;
+}
+static void middle()
+{
+	Node slow=head;
+	Node fast=head;
+	while(fast.next!=null&&fast.next.next!=null)
+	{
+		slow=slow.next;
+		fast=fast.next.next;
+	}
+	System.out.print(slow.data);
+}
+static void insertatpos(int pos,int ele)
+{
+	Node newnode=new Node(ele);
+	Node temp=head;
+	if(pos==1)
+	{
+		insertatbegin(ele);
+		return;
+	}
+	for(int i=1;i<pos;i++)
+	{
+		temp=temp.next;
+	}
+	newnode.next=temp.next;
+	temp.next=newnode;
+}
+static void display()
+{
+	Node temp=head;
+	while(temp!=null)
+	{
+		System.out.print(temp.data+" ");
+	temp=temp.next;
+	}
+}
+	public static void main(String[] args)
+	{
+       Scanner sc=new Scanner(System.in);
+	   int n=sc.nextInt();
+	   for(int i=0;i<n;i++)
+	   {
+		int val=sc.nextInt();
+		insertatend(val);
+	   }
+	   int pos=sc.nextInt();
+	   int ele=sc.nextInt();
+	   //deleleatbegin();
+	   //deleleatend();
+	   //middle();
+	   insertatpos(pos,ele);
+	   display();
+
+	}
+}
+
+
+
+import java.util.*;
+
+class Node
+{
+	int data;
+	Node next;
+	Node(int data)
+	{
+		this.data=data;
+		this.next=null;
+	}
+}
+
+public class Singlylinkiedlist
+{
+static Node head=null;
+static void insertatbegin(int data)
+{
+Node newnode=new Node(data);
+if(head==null)
+{
+	head=newnode;
+}
+else
+{
+	newnode.next=head;
+	head=newnode;
+}
+}
+
+static void insertatend(int data)
+{
+	Node newnode=new Node(data);
+	if(head==null)
+	{
+		head=newnode;
+		return;
+	}
+	Node temp=head;
+	while(temp.next!=null)
+	{
+		temp=temp.next;
+	}
+	temp.next=newnode;
+	newnode=temp;
+}
+
+
+static void deleleatbegin()
+{
+	head=head.next;
+}
+
+static void deleleatend()
+{
+	if(head.next==null)
+	{
+		head=null;
+		return;
+	}
+	Node temp=head;
+	while(temp.next.next!=null)
+	{
+		temp=temp.next;
+	}
+	temp.next=null;
+}
+
+static void display()
+{
+	Node temp=head;
+	while(temp!=null)
+	{
+		System.out.print(temp.data+" ");
+	temp=temp.next;
+	}
+}
+
+static void middle()
+{
+Node slow=head;
+Node fast=head;
+while(fast.next!=null && fast.next.next!=null)
+{
+	slow=slow.next;
+	fast=fast.next.next;
+}
+System.out.print(slow.data);
+}
+
+static void insertatpos(int pos,int ele)
+{
+	Node newnode=new Node(ele);
+	Node temp=head;
+	if(pos==1)
+	{
+		// newnode.next=head;
+		// head=newnode;
+
+		insertatbegin(ele);
+	return;
+	}
+	for(int i=1;i<pos-1;i++)
+	{
+      temp=temp.next;
+	}
+	newnode.next=temp.next;
+	temp.next=newnode;
+}
+
+static void deleteatpos(int pos)
+{
+	Node newnode=new Node(pos);
+	Node temp=head;
+  if(pos==1)
+  {
+	// head=head.next;
+	deleleatbegin();
+	return;
+  }
+	for(int i=1;i<pos-1;i++)
+	{
+      temp=temp.next;
+	}
+	temp.next=temp.next.next;
+}
+
+	public static void main(String[] args)
+	{
+       Scanner sc=new Scanner(System.in);
+	   int n=sc.nextInt();
+	   for(int i=0;i<n;i++)
+	   {
+		int val=sc.nextInt();
+		insertatend(val);
+	   }
+	   //deleleatbegin();
+	//    deleleatend();
+	int pos=sc.nextInt();
+	// int ele=sc.nextInt();
+	// insertatpos(pos,ele);
+	deleteatpos(pos);
+	    display();
+	//middle();
+	}
+}
+
+
+
+import java.util.*;
+
+class Node
+{
+int data;
+Node next;
+Node prev;
+Node(int data)
+{
+	this.data=data;
+	next=prev=null;
+}
+}
+public class Doublylinkedlist
+{
+	static Node head=null;
+	static Node tail=null;
+
+	static void insertatend(int data)
+	{
+		Node newnode=new Node(data);
+     if(head==null)
+	 {
+		head=tail=newnode;
+		return;
+	 }
+	
+		tail.next=newnode;
+		newnode.prev=tail;
+		tail=newnode;
+	 
+	}
+
+    static void display()
+	{
+		// Node temp=head;
+		// while(temp!=null)
+		// {
+		// 	System.out.print(temp.data+" ");
+		// 	temp=temp.next;
+		// }
+
+		Node temp=tail;
+		while(temp!=null)
+		{
+			System.out.print(temp.data+" ");
+			temp=temp.prev;
+		}
+	}
+
+	public static void main(String[] args)
+	{
+      Scanner sc=new Scanner(System.in);
+	  int n=sc.nextInt();
+	  for(int i=0;i<n;i++)
+	  {
+		int val=sc.nextInt();
+		insertatend(val);
+	  }
+	  display();
+	}
+}
+
+
+import java.util.*;
+
+class Node
+{
+int data;
+Node next;
+Node prev;
+Node(int data)
+{
+	this.data=data;
+	next=prev=null;
+}
+}
+public class Doublylinkedlist
+{
+	static Node head=null;
+	static Node tail=null;
+
+	static void insertatend(int data)
+	{
+		Node newnode=new Node(data);
+     if(head==null)
+	 {
+		head=tail=newnode;
+		return;
+	 }
+	
+		tail.next=newnode;
+		newnode.prev=tail;
+		tail=newnode;
+	 
+	}
+	static void insertatbegin(int data)
+	{
+		Node newnode=new Node(data);
+		if(head==null)
+		{
+			head=tail=newnode;
+			return;
+		}
+		newnode.next=head;
+		head.prev=newnode;
+		head=newnode;
+	}
+
+    static void display()
+	{
+		// Node temp=head;
+		// while(temp!=null)
+		// {
+		// 	System.out.print(temp.data+" ");
+		// 	temp=temp.next;
+		// }
+
+		Node temp=tail;
+		while(temp!=null)
+		{
+			System.out.print(temp.data+" ");
+			temp=temp.prev;
+		}
+	}
+
+	public static void main(String[] args)
+	{
+      Scanner sc=new Scanner(System.in);
+	  int n=sc.nextInt();
+	  for(int i=0;i<n;i++)
+	  {
+		int val=sc.nextInt();
+		//insertatend(val);
+		insertatbegin(val);
+	  }
+	  display();
+	}
+}
+
+
+import java.util.*;
+
+class Node
+{
+int data;
+Node next;
+Node prev;
+Node(int data)
+{
+	this.data=data;
+	next=prev=null;
+}
+}
+public class Doublylinkedlist
+{
+	static Node head=null;
+	static Node tail=null;
+
+	static void insertatend(int data)
+	{
+		Node newnode=new Node(data);
+     if(head==null)
+	 {
+		head=tail=newnode;
+		return;
+	 }
+	
+		tail.next=newnode;
+		newnode.prev=tail;
+		tail=newnode;
+	 
+	}
+	static void insertatbegin(int data)
+	{
+		Node newnode=new Node(data);
+		if(head==null)
+		{
+			head=tail=newnode;
+			return;
+		}
+		newnode.next=head;
+		head.prev=newnode;
+		head=newnode;
+	}
+	static void deleteatend()
+	{
+		tail=tail.prev;
+		tail.next=null;
+	}
+	static void deleteatbegin()
+	{
+		head=head.next;
+		head.prev=null;
+	}
+
+    static void display()
+	{
+		Node temp=head;
+		while(temp!=null)
+		{
+			System.out.print(temp.data+" ");
+			temp=temp.next;
+		}
+
+		// Node temp=tail;
+		// while(temp!=null)
+		// {
+		// 	System.out.print(temp.data+" ");
+		// 	temp=temp.prev;
+		// }
+	}
+
+	public static void main(String[] args)
+	{
+      Scanner sc=new Scanner(System.in);
+	  int n=sc.nextInt();
+	  for(int i=0;i<n;i++)
+	  {
+		int val=sc.nextInt();
+		insertatend(val);
+		//insertatbegin(val);
+	  }
+	  deleteatbegin();
+	  deleteatend();
+	  display();
+	}
+}
+
+
+import java.util.*;
+
+class Node
+{
+int data;
+Node next;
+Node prev;
+Node(int data)
+{
+	this.data=data;
+	next=prev=null;
+}
+}
+public class Doublylinkedlist
+{
+	static Node head=null;
+	static Node tail=null;
+
+	static void insertatend(int data)
+	{
+		Node newnode=new Node(data);
+     if(head==null)
+	 {
+		head=tail=newnode;
+		return;
+	 }
+	
+		tail.next=newnode;
+		newnode.prev=tail;
+		tail=newnode;
+	 
+	}
+	static void insertatbegin(int data)
+	{
+		Node newnode=new Node(data);
+		if(head==null)
+		{
+			head=tail=newnode;
+			return;
+		}
+		newnode.next=head;
+		head.prev=newnode;
+		head=newnode;
+	}
+	static void deleteatend()
+	{
+		tail=tail.prev;
+		tail.next=null;
+	}
+	static void deleteatbegin()
+	{
+		head=head.next;
+		head.prev=null;
+	}
+	static void insertatpos(int pos,int ele)
+	{
+		Node newnode=new Node(ele);
+		if(pos==1)
+		{
+			newnode.next=head;
+			head.prev=newnode;
+			head=newnode;
+			return;
+		}
+		Node temp=head;
+		for(int i=1;i<pos-1;i++)
+		{
+			temp=temp.next;
+		}
+		newnode.next=temp.next;
+		newnode.prev=temp;
+		temp.next.prev=newnode;
+		temp.next=newnode;
+
+	}
+
+    static void display()
+	{
+		Node temp=head;
+		while(temp!=null)
+		{
+			System.out.print(temp.data+" ");
+			temp=temp.next;
+		}
+
+		// Node temp=tail;
+		// while(temp!=null)
+		// {
+		// 	System.out.print(temp.data+" ");
+		// 	temp=temp.prev;
+		// }
+	}
+
+	public static void main(String[] args)
+	{
+      Scanner sc=new Scanner(System.in);
+	  int n=sc.nextInt();
+	  for(int i=0;i<n;i++)
+	  {
+		int val=sc.nextInt();
+		insertatend(val);
+		//insertatbegin(val);
+	  }
+	  int pos=sc.nextInt();
+	  int ele=sc.nextInt();
+	  //deleteatbegin();
+	  //deleteatend();
+	  insertatpos(pos,ele);
+	  display();
+	}
+}
+
+
+import java.util.*;
+
+class Node
+{
+int data;
+Node next;
+Node prev;
+Node(int data)
+{
+	this.data=data;
+	next=prev=null;
+}
+}
+public class Doublylinkedlist
+{
+	static Node head=null;
+	static Node tail=null;
+
+	static void insertatend(int data)
+	{
+		Node newnode=new Node(data);
+     if(head==null)
+	 {
+		head=tail=newnode;
+		return;
+	 }
+		tail.next=newnode;
+	    newnode.prev=tail;
+		tail=newnode;
+	}
+
+	static void insertatbegin(int data)
+	{
+		Node newnode=new Node(data);
+     if(head==null)
+	 {
+		head=tail=newnode;
+		return;
+	 }
+		newnode.next=head;
+		head.prev=newnode;
+		head=newnode;
+	}
+
+    static void deleteatbegin()
+	{
+		head=head.next;
+		head.prev=null;
+	}
+
+	static void deleteatend()
+	{
+		tail=tail.prev;
+		tail.next=null;
+	}
+
+    static void insertatpos(int pos,int ele)
+	{
+		Node newnode=new Node(ele);
+		if(pos==1)
+		{
+			newnode.next=head;
+			head.prev=newnode;
+			head=newnode;
+			return;
+		}
+        Node temp=head;
+		for(int i=1;i<pos-1;i++)
+		{
+          temp=temp.next;
+		}
+		newnode.next=temp.next;
+		newnode.prev=temp;
+		temp.next.prev=newnode;
+		temp.next=newnode;
+	}
+
+static void deleteatpos(int pos)
+	{
+		Node newnode=new Node(pos);
+		if(pos==1)
+		{
+			head=head.next;
+			head.prev=null;
+			return;
+		}
+		 Node temp=head;
+		 	for(int i=1;i<pos-1;i++)
+		{
+          temp=temp.next;
+		}
+		if(temp.next==tail)
+		{
+			tail=tail.prev;
+			tail.next=null;
+			return;
+		}
+       
+	
+		temp.next=temp.next.next;
+		temp.next.prev=temp;
+	}
+
+    static void display()
+	{
+		Node temp=head;
+		while(temp!=null)
+		{
+			System.out.print(temp.data+" ");
+			temp=temp.next;
+		}
+
+		// Node temp=tail;
+		// while(temp!=null)
+		// {
+		// 	System.out.print(temp.data+" ");
+		// 	temp=temp.prev;
+		// }
+	}
+
+	public static void main(String[] args)
+	{
+      Scanner sc=new Scanner(System.in);
+	  int n=sc.nextInt();
+	  for(int i=0;i<n;i++)
+	  {
+		int val=sc.nextInt();
+		insertatend(val);
+		//insertatbegin(val);
+	  }
+	//   deleteatbegin();
+	//   deleteatend();
+
+	int pos=sc.nextInt();
+	// int ele=sc.nextInt();
+	// insertatpos(pos,ele);
+
+	deleteatpos(pos);
+
+	  display();
+	}
+}
+
+
+
+import java.util.*;
+
+class Node
+{
+int data;
+Node next;
+Node(int data)
+{
+	this.data=data;
+	next=null;
+}
+}
+public class Singlycircularlinkedlist
+{
+	static Node head=null;
+    static Node tail=null;
+ 
+   static void insertatbegin(int data)
+   {
+	Node newnode=new Node(data);
+	if(head==null)
+	{
+		head=tail=newnode;
+        tail.next=head;
+		return;
+	}
+	newnode.next=head;
+	head=newnode;
+	 tail.next=head;
+   }
+
+     static void insertatend(int data)
+   {
+	Node newnode=new Node(data);
+	if(head==null)
+	{
+		head=tail=newnode;
+        tail.next=head;
+		return;
+	}
+	tail.next=newnode;
+	tail=newnode;
+	tail.next=head;
+
+   }
+
+    static void display()
+	{
+		Node temp=head;
+		do
+		{
+			System.out.print(temp.data+" ");
+			temp=temp.next;
+		}
+		while(temp!=head);
+		
+	}
+
+	public static void main(String[] args)
+	{
+      Scanner sc=new Scanner(System.in);
+	  int n=sc.nextInt();
+	  for(int i=0;i<n;i++)
+	  {
+		int val=sc.nextInt();
+		//insertatbegin(val);
+		insertatend(val);
+	}
+	display();
+	}
+}
+
+
+import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+	Node(int data)
+	{
+		this.data=data;
+		this.next=null;
+	}
+
+}
+public class Stack{
+static Node top=null;
+static void push(int data)
+{
+	Node newnode=new Node(data);
+	if(top==null)
+	{
+		top=newnode;
+		return;
+	}
+	newnode.next=top;
+	top=newnode;
+}
+static void pop()
+{
+	System.out.println("popped"+top.data);
+	top=top.next;
+}
+static void peek()
+{
+	System.out.print("peek"+top.data);
+}
+static void display()
+{
+	Node temp=top;
+    while(temp!=null){
+		System.out.print(temp.data+" ");
+		temp=temp.next;
+	}
+}	
+	public static void main(String[]args){
+		Scanner s=new Scanner(System.in);
+        int a=s.nextInt();
+		for(int i=0;i<a;i++)
+		{
+			int val=s.nextInt();
+			push(val);
+		}
+		// pop();
+		// peek();
+		display();
+	}
+}
+
+
+
+import java.util.*;
+
+public class Stack{
+ static int top=-1;
+ static int size;
+ static int arr[];
+
+ static void push(int data)
+ {
+  if(isFull())
+  {
+	System.out.print("stack is full");
+	return;
+  }
+  else
+  {
+	top++;
+	arr[top]=data;
+  }
+ }
+
+static boolean isFull()
+{
+	return top==size-1;
+}
+
+static boolean isEmpty()
+{
+	return top==-1;
+}
+
+static void pop()
+{
+		System.out.println("popped "+ arr[top]);
+	top--;
+
+}
+
+static void peek()
+{
+		System.out.println("peek "+ arr[top]);
+
+
+}
+ static void display()
+ {
+	for(int i=top;i>=0;i--)
+	{
+		System.out.print(arr[i]+" ");
+	}
+ }
+
+	public static void main(String[] args)
+	{
+		Scanner sc=new Scanner(System.in);
+		size=sc.nextInt();
+		arr=new int[size];
+		for(int i=0;i<size;i++)
+		{
+			int val=sc.nextInt();
+			push(val);
+		}
+		pop();
+		peek();
+		display();
+	}
+}
+
+
+import java.util.*;
+
+public class validparenthesis{
+ static int top=-1;
+ static char stack[];
+
+ static void push(char c)
+ {
+	top++;
+	stack[top]=c;
+ }
+
+static char pop()
+{
+	return stack[top--];
+}
+
+public static void main(String[] args)
+	{
+		Scanner sc=new Scanner(System.in);
+		String str=sc.next();
+		stack=new char[str.length()];
+        boolean valid=true;
+		for(int i=0;i<str.length();i++)
+		{
+			char ch=str.charAt(i);
+			if(ch=='{'||ch=='('||ch=='[')
+			{
+				push(ch);
+			}
+			else
+			{
+				if(top==-1)
+				{
+		valid=false;
+		break;
+				}
+				char p=pop();
+				if((ch==')' && p!='(')||(ch=='}' && p!='{')||(ch==']' && p!='['))
+				{
+				valid=false;
+				break;
+			}
+		}
+	}
+	if(top!=-1)
+		valid=false;
+	
+	if(valid)
+      System.out.print("valid");
+	else
+System.out.print("not valid");
+	
+}
+}
+
+
+import java.util.*;
+
+public class Main{
+	public static int precedance(char ch)
+	{
+		if(ch=='*'||ch=='/') return 2;
+		if(ch=='+'||ch=='-') return 1;
+
+		return 0;
+	}
+	public static void main(String[] args)
+	{
+     Scanner sc=new Scanner(System.in);
+	 String str=sc.next();
+
+	 Stack<Character> Operator= new Stack<>();
+	 Stack<String> Operand = new Stack<>();
+
+	 for(int i=0;i<str.length();i++)
+	 {
+		char ch=str.charAt(i);
+		if(ch=='(')
+		{
+			Operator.push(ch);
+		}
+		else if(ch==')')
+		{
+			while(!Operator.isEmpty() && Operator.peek()!='(')
+			{
+				char opr=Operator.pop();
+				String value2=Operand.pop();
+				String value1=Operand.pop();
+				Operand.push(opr + value1 + value2);
+			}
+			Operator.pop();
+		}	
+		else if(ch=='+'||ch=='-'||ch=='*'||ch=='/')
+		{
+			while(!Operator.isEmpty() && Operator.peek()!='(' && precedance(ch)<=precedance(Operator.peek()))
+			{
+                char opr=Operator.pop();
+				String value2=Operand.pop();
+				String value1=Operand.pop();
+				Operand.push(opr + value1 + value2);
+			}
+			Operator.push(ch);
+		}
+		else{
+			Operand.push(""+ch);
+		}
+	 }
+	 while(!Operator.isEmpty())
+	 {
+		char opr=Operator.pop();
+				String value2=Operand.pop();
+				String value1=Operand.pop();
+				Operand.push(opr + value1 + value2);
+	 }
+	 System.out.print(Operand.peek());
+	}
+}
+
+
+import java.util.*;
+
+public class Main{
+	public static int precedance(char ch)
+	{
+		if(ch=='*'||ch=='/') return 2;
+		if(ch=='+'||ch=='-') return 1;
+
+		return 0;
+	}
+	public static void main(String[] args)
+	{
+     Scanner sc=new Scanner(System.in);
+	 String str=sc.next();
+
+	 Stack<Character> Operator= new Stack<>();
+	 Stack<String> Operand = new Stack<>();
+
+	 for(int i=0;i<str.length();i++)
+	 {
+		char ch=str.charAt(i);
+		if(ch=='(')
+		{
+			Operator.push(ch);
+		}
+		else if(ch==')')
+		{
+			while(!Operator.isEmpty() && Operator.peek()!='(')
+			{
+				char opr=Operator.pop();
+				String value2=Operand.pop();
+				String value1=Operand.pop();
+				Operand.push(value1 + value2+opr);
+			}
+			Operator.pop();
+		}	
+		else if(ch=='+'||ch=='-'||ch=='*'||ch=='/')
+		{
+			while(!Operator.isEmpty() && Operator.peek()!='(' && precedance(ch)<=precedance(Operator.peek()))
+			{
+                char opr=Operator.pop();
+				String value2=Operand.pop();
+				String value1=Operand.pop();
+				Operand.push(value1 + value2+opr);
+			}
+			Operator.push(ch);
+		}
+		else{
+			Operand.push(""+ch);
+		}
+	 }
+	 while(!Operator.isEmpty())
+	 {
+		char opr=Operator.pop();
+				String value2=Operand.pop();
+				String value1=Operand.pop();
+				Operand.push(value1 + value2+opr);
+	 }
+	 System.out.print(Operand.peek());
+	}
+}

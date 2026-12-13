@@ -1,0 +1,12 @@
+// Traverse a predefined array
+// Organized from the uploaded Java practice notes.
+
+public class 03-PredefinedArray {
+	public static void main(String[] args) {
+		int [] arr={1,2,3,4,5,6,7,8};
+		for(int i=0;i<arr.length;i+=1)
+		{
+			System.out.print(arr[i]+" ");
+		}
+	}
+}
